@@ -1,0 +1,66 @@
+{
+    "admin": {
+        "password": "1234",
+        "role": "admin",
+        "fullname": "ผู้ดูแลระบบ",
+        "phone": "0993315977",
+        "birthdate": "22-04-2547",
+        "address": "186 จังหวัดราชบุรี ต.สวนกล้วย อ.บ้านโป่ง"
+    },
+    "user1": {
+        "password": "abcd",
+        "role": "user",
+        "fullname": "pongsatorn",
+        "phone": "0812433450",
+        "birthdate": "2000-05-15",
+        "address": "186 หมู๋บ้านเจริญทรัพย์"
+    },
+    "jeen": {
+        "password": "123",
+        "role": "user",
+        "fullname": "วรนนท์",
+        "phone": "0897654241",
+        "birthdate": "2004-06-08",
+        "address": "143/12 ระนอง"
+    },
+    "jeen1": {
+        "password": "123",
+        "role": "user",
+        "fullname": "วรนนท์1",
+        "phone": "0912213344",
+        "birthdate": "2004-04-22",
+        "address": "186/11 ราชบุรี"
+    },
+    "jeen2": {
+        "password": "123",
+        "role": "user",
+        "fullname": "วรนนท์2",
+        "phone": "0897654298",
+        "birthdate": "2005-10-02",
+        "address": "90 สมุทรปราการ"
+    },
+    "jeen3": {
+        "password": "123",
+        "role": "user",
+        "fullname": "วรนนท์3",
+        "phone": "0897654234",
+        "birthdate": "2025-09-26",
+        "address": "99 เพชรเกษม"
+    },
+    "jeen4": {
+        "password": "12345",
+        "role": "user",
+        "fullname": "วรนนท์4",
+        "phone": "0897654240",
+        "birthdate": "2000-07-08",
+        "address": "123 /11"
+    },
+    "jeen5": {
+        "password": "1234",
+        "role": "user",
+        "fullname": "วรนนท์5",
+        "phone": "0897654243",
+        "birthdate": "2003-05-09",
+        "address": "88"
+    }
+}
